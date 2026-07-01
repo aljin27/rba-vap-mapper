@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+
+# Project - never commit real audit PDFs or Excel outputs
+sample_input/*.pdf
+sample_output/*.xlsx
+sample_output/*.xls
+sample_output/*_QA.txt
+
+# Logs
+*.log
